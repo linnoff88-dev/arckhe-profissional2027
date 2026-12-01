@@ -89,5 +89,5 @@ Sete pesquisas de mercado + síntese transversal. A base de evidência por trás
 
 Conteúdo livre para uso, adaptaçêo e redistribuiçêo por qualquer pessoa ou comunidade.
 
-[Ver no GitHub :material-github:](https://github.com/linnoff88-dev/profissional2027){ .md-button .md-button--primary }
+[Ver no GitHub :material-github:](https://github.com/linnoff88-dev/arckhe-profissional2027){ .md-button .md-button--primary }
 [Começar pelo Manifesto :material-book-open-page-variant:](conteudo/nivel-1-manifesto/01-manifesto.md){ .md-button }
