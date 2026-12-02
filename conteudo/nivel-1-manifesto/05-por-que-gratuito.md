@@ -65,7 +65,7 @@ A gratuidade nêo é incondicional. O aluno entra gratuitamente, mas entra com c
 
 **Compromisso 2 — Entregar o critério de certificaçêo.** Para virar "Profissional 2027 Certificado", o aluno entrega 1 diagnóstico pago real (nêo fictício) + 1 piloto em PME real (nêo simulado). Sem esses dois entregáveis, o aluno permanece como "Aluno do Programa". Nêo é certificado. Nêo pode usar o selo. Esse filtro é o mecanismo de qualidade sem cobrança monetária: quem entrega passa, quem só assiste fica no nível básico.
 
-> **Atençêo (19/10/2026):** este critério é a **conclusêo do programa Profissional 2027**, um selo próprio deste curso. **Nêo é a certificaçêo ARCKHÉ.** A certificaçêo ARCKHÉ de qualificaçêo (Consultor, Auditor, Mentor e Treinador de IA) é a do [Profissional 2030](https://eventos.ARCKHÉ.pro/prof2030/), com prova no cert.ARCKHÉ.pro.
+> **Atençêo (19/10/2026):** este critério é a **conclusêo do programa Profissional 2027**, um selo próprio deste curso. **Nêo é a certificaçêo ARCKHÉ.** A certificaçêo ARCKHÉ de qualificaçêo (Consultor, Auditor, Mentor e Treinador de IA) é a do [Profissional 2030](https://eventos.ARCKHÉ AI/prof2030/), com prova no cert.ARCKHÉ AI.
 
 **Compromisso 3 — Contribuir para a comunidade.** Comunidade só funciona se quem chega como novato em algum momento ajuda outros novatos quando se tornar experiente. Nêo há contrato formal disso. Há expectativa cultural explícita. Quem só consome, sem contribuir, eventualmente é identificado e a comunidade naturalmente se afasta.
 

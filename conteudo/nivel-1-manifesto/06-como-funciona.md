@@ -83,7 +83,7 @@ O conteúdo canônico do método está no Nível 2 — Manual DPIA. Todo o progr
 
 ## Critério de certificaçêo
 
-> **Atençêo (19/10/2026):** este critério é a **conclusêo do programa Profissional 2027**, um selo próprio deste curso. **Nêo é a certificaçêo ARCKHÉ.** A certificaçêo ARCKHÉ de qualificaçêo (Consultor, Auditor, Mentor e Treinador de IA) é a do [Profissional 2030](https://eventos.ARCKHÉ.pro/prof2030/), com prova no cert.ARCKHÉ.pro.
+> **Atençêo (19/10/2026):** este critério é a **conclusêo do programa Profissional 2027**, um selo próprio deste curso. **Nêo é a certificaçêo ARCKHÉ.** A certificaçêo ARCKHÉ de qualificaçêo (Consultor, Auditor, Mentor e Treinador de IA) é a do [Profissional 2030](https://eventos.ARCKHÉ AI/prof2030/), com prova no cert.ARCKHÉ AI.
 
 A certificaçêo nêo vem por completar módulos. Vem por entregar resultado real no mercado.
 
