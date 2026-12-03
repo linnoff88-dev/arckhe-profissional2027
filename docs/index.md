@@ -7,7 +7,7 @@ hide:
 
 **Programa gratuito de formaçêo de Implementadores de Soluções de IA para pequenas e médias empresas brasileiras.**
 
-Construído pela comunidade [ARCKHÉ.vip](https://ARCKHÉ.vip) e publicado em texto direto e prático em [ARCKHÉ AI](https://ARCKHÉ AI).
+Construído pela comunidade [ARCKHÉ.vip](https://linnoff88-dev.github.io/arckhe-ai/) e publicado em texto direto e prático em [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
 
 ---
 
@@ -80,8 +80,8 @@ Sete pesquisas de mercado + síntese transversal. A base de evidência por trás
 ## Quem está por trás
 
 **Curadoria:** Nei Maldaner — 40 anos de TI, fundador do SISNEMA (100 mil profissionais de TI formados ao longo de quatro décadas).
-**Comunidade:** [ARCKHÉ.vip](https://ARCKHÉ.vip) e marca pessoal com 500 mil seguidores em redes sociais.
-**Plataforma:** [ARCKHÉ AI](https://ARCKHÉ AI) — treinamento gratuito, texto direto, prático.
+**Comunidade:** [ARCKHÉ.vip](https://linnoff88-dev.github.io/arckhe-ai/) e marca pessoal com 500 mil seguidores em redes sociais.
+**Plataforma:** [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/) — treinamento gratuito, texto direto, prático.
 
 ---
 
