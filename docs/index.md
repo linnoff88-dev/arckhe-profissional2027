@@ -48,19 +48,19 @@ Esse é o método **DPIA + Acompanhamento**.
 
 ## O que você vai encontrar aqui
 
-[**Manifesto**](conteudo/nivel-1-manifesto/01-manifesto.md)
+[**Manifesto**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo)
 A tese, o perfil profissional, o tamanho da oportunidade, o porquê do modelo gratuito.
 
-[**Método DPIA**](metodo/dpia-canonico.md)
+[**Método DPIA**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/metodo)
 Manual canônico do método + quatro trilhas pedagógicas (Diagnosticar, Processar, Instruir, Automatizar).
 
-[**Aplicaçêo**](conteudo/nivel-3-aplicacao/bloco-a-venda/00-visao-geral.md)
+[**Aplicaçêo**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo)
 Venda consultiva, contratos, LGPD, treinamento do cliente, sustentaçêo no campo.
 
-[**Biblioteca AIOS**](conteudo/nivel-4-aios/00-introducao.md)
+[**Biblioteca AIOS**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo)
 Doze módulos prontos para uso — atendimento, pedidos, agendamento, cobrança, propostas, e mais.
 
-[**Fundamentaçêo**](pesquisa/00-sintese-transversal.md)
+[**Fundamentaçêo**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/pesquisa)
 Sete pesquisas de mercado + síntese transversal. A base de evidência por trás de cada decisêo.
 
 ---
@@ -90,4 +90,4 @@ Sete pesquisas de mercado + síntese transversal. A base de evidência por trás
 Conteúdo livre para uso, adaptaçêo e redistribuiçêo por qualquer pessoa ou comunidade.
 
 [Ver no GitHub :material-github:](https://github.com/linnoff88-dev/arckhe-profissional2027){ .md-button .md-button--primary }
-[Começar pelo Manifesto :material-book-open-page-variant:](conteudo/nivel-1-manifesto/01-manifesto.md){ .md-button }
+[Começar pelo Manifesto :material-book-open-page-variant:](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo){ .md-button }

@@ -17,7 +17,7 @@ Construído pela comunidade [arckhe.vip](https://arckhe.vip) e publicado em text
 - **Distribuição:** comunidade arckhe.vip + plataforma https://linnoff88-dev.github.io/arckhe-profissional2027 + redes sociais (500k seguidores).
 - **Método:** **DPIA** — Diagnosticar → Processar → Instruir → Automatizar, com Acompanhamento como loop externo de manutenção.
 - **Duração:** 10–12 semanas, ~100 horas.
-- **Conclusão (selo próprio do programa, não é a certificação ARCKHÉ AI):** mediante entrega de 1 diagnóstico pago real + 1 piloto em PME real. A certificação ARCKHÉ AI é a do [Profissional 2030](https://linnoff88-dev.github.io/arckhe-profissional2027/prof2030/).
+- **Conclusão (selo próprio do programa, não é a certificação ARCKHÉ AI):** mediante entrega de 1 diagnóstico pago real + 1 piloto em PME real. A certificação ARCKHÉ AI é a do [Profissional 2030](https://linnoff88-dev.github.io/arckhe-profissional2027/).
 - **Foco geográfico:** Brasil, português brasileiro.
 - **Modelo de relação:** mercado aberto, sem franquia, sem selo restritivo.
 
