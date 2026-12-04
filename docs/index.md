@@ -5,7 +5,7 @@ hide:
 
 # Profissional 2027
 
-**Programa gratuito de formaçêo de Implementadores de Soluções de IA para pequenas e médias empresas brasileiras.**
+**Programa gratuito de formação de Implementadores de Soluções de IA para pequenas e médias empresas brasileiras.**
 
 Construído pela comunidade [ARCKHÉ.vip](https://linnoff88-dev.github.io/arckhe-ai/) e publicado em texto direto e prático em [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/).
 
@@ -15,7 +15,7 @@ Construído pela comunidade [ARCKHÉ.vip](https://linnoff88-dev.github.io/arckhe
 
 > **Ferramenta é commodity. Processo é o ativo.**
 
-Hoje, 100% das PMEs brasileiras já testaram alguma forma de IA. Apenas 9% têm ROI mensurado. O Brasil nêo precisa de mais ferramentas. Precisa de profissionais com método.
+Hoje, 100% das PMEs brasileiras já testaram alguma forma de IA. Apenas 9% têm ROI mensurado. O Brasil não precisa de mais ferramentas. Precisa de profissionais com método.
 
 ---
 
@@ -27,7 +27,7 @@ Um **Implementador de Soluções de IA** capaz de:
 - **Processar** o conhecimento tácito do negócio em playbooks operacionais.
 - **Instruir** agentes de IA com regras, exemplos e critérios objetivos.
 - **Automatizar** o fluxo no ambiente do cliente (WhatsApp, ERP brasileiro, PIX, NF-e).
-- **Acompanhar** a operaçêo, treinar o cliente e sustentar a adoçêo.
+- **Acompanhar** a operação, treinar o cliente e sustentar a adoção.
 
 Esse é o método **DPIA + Acompanhamento**.
 
@@ -37,12 +37,12 @@ Esse é o método **DPIA + Acompanhamento**.
 
 | Item | Detalhe |
 |---|---|
-| **Duraçêo** | 10 a 12 semanas, ~100 horas |
+| **Duração** | 10 a 12 semanas, ~100 horas |
 | **Modelo** | 100% gratuito, open source, em português brasileiro |
 | **Estrutura** | Núcleo generalista + módulos verticais opcionais (distribuidoras, clínicas, contábeis) |
-| **Certificaçêo** | Após entregar 1 diagnóstico pago real + 1 piloto em PME real |
-| **Distribuiçêo** | ARCKHÉ AI + comunidade ARCKHÉ.vip |
-| **Relaçêo com formados** | Mercado aberto. Sem franquia, sem selo restritivo |
+| **Certificação** | Após entregar 1 diagnóstico pago real + 1 piloto em PME real |
+| **Distribuição** | ARCKHÉ AI + comunidade ARCKHÉ.vip |
+| **Relação com formados** | Mercado aberto. Sem franquia, sem selo restritivo |
 
 ---
 
@@ -54,21 +54,21 @@ A tese, o perfil profissional, o tamanho da oportunidade, o porquê do modelo gr
 [**Método DPIA**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/metodo)
 Manual canônico do método + quatro trilhas pedagógicas (Diagnosticar, Processar, Instruir, Automatizar).
 
-[**Aplicaçêo**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo)
-Venda consultiva, contratos, LGPD, treinamento do cliente, sustentaçêo no campo.
+[**Aplicação**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo)
+Venda consultiva, contratos, LGPD, treinamento do cliente, sustentação no campo.
 
 [**Biblioteca AIOS**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo)
 Doze módulos prontos para uso — atendimento, pedidos, agendamento, cobrança, propostas, e mais.
 
-[**Fundamentaçêo**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/pesquisa)
-Sete pesquisas de mercado + síntese transversal. A base de evidência por trás de cada decisêo.
+[**Fundamentação**](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/pesquisa)
+Sete pesquisas de mercado + síntese transversal. A base de evidência por trás de cada decisão.
 
 ---
 
 ## Stack canônica do programa
 
 - **LLM:** Claude Sonnet 4.6 + Claude Haiku 4.5 (com prompt caching)
-- **Orquestraçêo:** n8n self-hosted em Hetzner
+- **Orquestração:** n8n self-hosted em Hetzner
 - **Memória:** Supabase com pgvector quando necessário
 - **Mensageria:** WhatsApp Cloud API oficial (Meta)
 - **ERPs locais:** Bling, Omie, Conta Azul via REST
@@ -87,7 +87,7 @@ Sete pesquisas de mercado + síntese transversal. A base de evidência por trás
 
 ## Licença
 
-Conteúdo livre para uso, adaptaçêo e redistribuiçêo por qualquer pessoa ou comunidade.
+Conteúdo livre para uso, adaptação e redistribuição por qualquer pessoa ou comunidade.
 
 [Ver no GitHub :material-github:](https://github.com/linnoff88-dev/arckhe-profissional2027){ .md-button .md-button--primary }
 [Começar pelo Manifesto :material-book-open-page-variant:](https://linnoff88-dev.github.io/arckhe-profissional2027/docs/conteudo){ .md-button }
